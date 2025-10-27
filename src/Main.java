@@ -2,24 +2,26 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+        System.out.println("Queue");
 
-        Stack stack = new Stack(5); // Creating a stack of size 5
-
-        // Pushing elements onto the stack
-        stack.push(10);
-        stack.push(20);
-
-        // Peeking the top element
-        System.out.println("Top element of the stack: " + stack.top());
-
-        // Popping elements from the stack
-        stack.pop();
-        stack.pop();
-        stack.pop(); // Trying to pop from an empty stack
-
-        // Checking if the stack is empty
-        System.out.println("Is stack empty? " + stack.isEmpty());
-            //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
+        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
         // to see how IntelliJ IDEA suggests fixing it.
+
+//        Queue
+//        Definition:
+//        Queue: First In, First Out
+        Queue list = new Queue(4);
+
+        list.Enqueue(5);
+        list.Enqueue(6);
+        list.Enqueue(7);
+
+        list.Dequeue();
+
+        list.Enqueue(4);
+        list.Enqueue(3);
+        list.Enqueue(2);
+
+        list.Display();
     }
 }
