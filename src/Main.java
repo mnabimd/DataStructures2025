@@ -2,26 +2,24 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Queue");
 
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
+//        Generics
 
-//        Queue
-//        Definition:
-//        Queue: First In, First Out
-        Queue list = new Queue(4);
+        MyList<Integer> list = new MyList<Integer>();
 
-        list.Enqueue(5);
-        list.Enqueue(6);
-        list.Enqueue(7);
+        list.insert_data(5);
+        list.insert_data(4);
+        list.insert_data(2);
 
-        list.Dequeue();
+        list.showAllData();
 
-        list.Enqueue(4);
-        list.Enqueue(3);
-        list.Enqueue(2);
+        MyList<String> list2 = new MyList<String>();
 
-        list.Display();
+        list2.insert_data("Hello");
+        list2.insert_data("World");
+
+        Test<String, Integer> ahmad = new Test<String, Integer>();
+
+
     }
 }
