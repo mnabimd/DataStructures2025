@@ -2,24 +2,22 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
+//        recursion
 
-//        Generics
+        int f5 = factorial_n(-5);
 
-        MyList<Integer> list = new MyList<Integer>();
+        System.out.println(f5);
+    }
 
-        list.insert_data(5);
-        list.insert_data(4);
-        list.insert_data(2);
+    public static int factorial_n(int number) {
+        if (number < 0) {
+            return 0;
+        }
+        if (number == 0) {
+//            Base Condition
+            return 1;
+        }
 
-        list.showAllData();
-
-        MyList<String> list2 = new MyList<String>();
-
-        list2.insert_data("Hello");
-        list2.insert_data("World");
-
-        Test<String, Integer> ahmad = new Test<String, Integer>();
-
-
+        return number * factorial_n(number - 1);
     }
 }
