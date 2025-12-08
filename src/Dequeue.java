@@ -29,6 +29,7 @@ public class Dequeue
     {
         return front == -1;
     }
+
     public void InsertAtFront(int item)
     {
         if (IsFull())
@@ -68,7 +69,8 @@ public class Dequeue
             rear = 0;
         }
         // if a case where REAR is at (size - 1) but still not Full()
-        // because maybe the 0 index has been cleared by deleteFront()
+        // because
+        // the 0 index has been cleared by deleteFront()
         else if (rear == size - 1)
         {
             rear = 0;

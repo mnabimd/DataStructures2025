@@ -15,6 +15,10 @@ public class Main {
 
         dq.DeleteAtRear();
 
+        dq.InsertAtFront(6);
+        dq.InsertAtFront(7);
+        dq.InsertAtFront(8);
+
 
         System.out.println(dq.GetFront());
         System.out.println(dq.GetRear());
